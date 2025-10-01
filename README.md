@@ -1,2 +1,0 @@
-# MoopApp-mobile
-challenge mobile
